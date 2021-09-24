@@ -3,9 +3,9 @@
 **Model Implementation**
 * [Overview](https://github.com/tjhladish/covid-abm/wiki/Model-Overview)
 * [SARS-CoV-2 and VOCs](https://github.com/tjhladish/covid-abm/wiki/SARS-CoV-2-and-VOCs)
-* Infections and disease
+* [Infections and Disease](https://github.com/tjhladish/covid-abm/wiki/Infections-and-Disease)
 * Vaccination
-* Simulated reporting effects
+* Simulated Reporting Effects
 * Model Minutia
 
 **Synthetic Population**
