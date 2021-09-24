@@ -4,7 +4,7 @@ Our model explicitly represents people and places. For example, we often simulat
 * 2.3 million workplaces
 * 7.6 thousand schools
 * 3.8 thousand long-term care facilities
-* 300 health facilities (e.g., hospitals)
+* 300 health facilities (i.e., hospitals)
 
 ## Human Synthetic Population
 The human synthetic population for this ABM is assumed to have a constant size and age structure in order to reduce computational complexity. Individuals have fixed age, gender, and household assignment.
