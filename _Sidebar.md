@@ -6,6 +6,7 @@
 * Infections and disease
 * Vaccination
 * Simulated reporting effects
+* Model Minutia
 
 **Synthetic Population**
 * [Overview](https://github.com/tjhladish/covid-abm/wiki/Synthetic-Population-Overview)
