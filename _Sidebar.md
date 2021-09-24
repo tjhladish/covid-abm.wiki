@@ -6,7 +6,7 @@
 * [Infections and Disease](https://github.com/tjhladish/covid-abm/wiki/Infections-and-Disease)
 * Vaccination
 * Simulated Reporting Effects
-* Model Minutia
+* [Model Minutia](https://github.com/tjhladish/covid-abm/wiki/Model-Minutia)
 
 **Synthetic Population**
 * [Overview](https://github.com/tjhladish/covid-abm/wiki/Synthetic-Population-Overview)
